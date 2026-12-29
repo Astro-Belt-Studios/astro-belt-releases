@@ -1,0 +1,22 @@
+# Opens an empty draft release in the studio's name. The files are added afterwards.
+name: Draft release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag, for example launcher-1.0.0
+        required: true
+      title:
+        description: Title
+        required: true
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+        run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes "In preparation." --draft --target main
