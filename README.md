@@ -33,7 +33,7 @@ Astro Belt is a space survival and automation game for one to four players on Wi
 
 ## How releases will work
 
-- **Use the launcher.** It installs the game, tells you when a new version is out and updates it when you say so. You won't have to come back here to look for new versions.
+- **Use the launcher.** It installs the game, tells you when a new version is out and updates it when you say so. You won't have to come back here to look for new versions. The launcher keeps itself up to date in the same way.
 - **Every release comes with notes** on what's new and what's fixed.
 - **Official downloads will only be here and on [playastrobelt.com](https://playastrobelt.com).** If that ever changes, we'll say so in both places.
 
