@@ -6,7 +6,7 @@
 
 Astro Belt is a space survival and automation game for one to four players on Windows PC, made by Astro Belt Studios, a small independent studio in the UK.
 
-[Website](https://playastrobelt.com) · [The Wren](https://playastrobelt.com/fleet) · [Discord](https://discord.gg/g25EbmvSuP)
+[Website](https://playastrobelt.com) · [The Wren](https://playastrobelt.com/fleet) · [Discord](https://discord.gg/mtDejYa87k)
 
 > **Nothing to download yet.** Astro Belt is still in development. Finished versions of the game and its launcher will appear on this page, under **Releases**. There is no release date yet.
 
@@ -39,13 +39,13 @@ Astro Belt is a space survival and automation game for one to four players on Wi
 
 ## Questions
 
-**Can I play it yet?** Not yet. News comes first on [Discord](https://discord.gg/g25EbmvSuP).
+**Can I play it yet?** Not yet. News comes first on [Discord](https://discord.gg/mtDejYa87k).
 
 **What will I need?** A 64-bit Windows PC. We'll share the full requirements before the first release.
 
 **Can I see the source code?** No. This page is only for finished versions.
 
-**I have an idea or a question.** Tell us on [Discord](https://discord.gg/g25EbmvSuP).
+**I have an idea or a question.** Tell us on [Discord](https://discord.gg/mtDejYa87k).
 
 ---
 
